@@ -18,3 +18,14 @@ body {
 html {
     min-height: 100vh;
 }
+.links {
+    text-align: center;
+}
+a {
+    color:rgb(0, 0, 0);
+    text-decoration: none;
+    background-color: azure;
+    border-radius: 10px;
+    padding: 10px;
+    font-family: Roboto Condensed;
+}
